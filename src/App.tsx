@@ -1151,13 +1151,13 @@ export default function App() {
         signal: controller.signal,
       });
 
-      const base = (fileName ? fileName.replace(/\.[^.]+$/, "") : "sada-export")
+      const base = (fileName ? fileName.replace(/\.[^.]+$/, "") : "expert-editing-export")
         .replace(/[^a-zA-Z0-9_-]+/g, "-")
         .slice(0, 40);
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = `${base || "sada-export"}.webm`;
+      a.download = `${base || "expert-editing-export"}.webm`;
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -1461,7 +1461,7 @@ export default function App() {
 
   const handleSaveProjectAs = () => {
     const snapshot = buildProjectSnapshot();
-    const base = (fileName ? fileName.replace(/\.[^.]+$/, "") : "sada-project")
+    const base = (fileName ? fileName.replace(/\.[^.]+$/, "") : "expert-editing-project")
       .replace(/[^a-zA-Z0-9_-]+/g, "-")
       .slice(0, 40);
     const blob = new Blob([JSON.stringify(snapshot, null, 2)], {
@@ -1470,7 +1470,7 @@ export default function App() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `${base || "sada-project"}.sadastudio.json`;
+    a.download = `${base || "expert-editing-project"}.expertstudio.json`;
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
@@ -1988,7 +1988,7 @@ export default function App() {
           {/* Minimal Landscape Header */}
           <header className="h-10 sm:h-12 px-3 sm:px-5 border-b border-[#202630] bg-[#11141A] flex items-center justify-between gap-3 shrink-0">
             <span className="font-display text-sm sm:text-base font-bold tracking-tight text-[#F1F5F9] whitespace-nowrap shrink-0">
-              Sada Studio
+              Expert Editing Studio
             </span>
 
             <div className="flex items-center gap-2 shrink-0">

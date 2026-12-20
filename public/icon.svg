@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
   <rect width="512" height="512" rx="112" fill="#0E1014"/>
   <rect x="44" y="44" width="424" height="424" rx="88" fill="#14171D" stroke="#242B37" stroke-width="10"/>
-  <!-- Stylized audio waveform bars (Sada Studio) -->
+  <!-- Stylized audio waveform bars (Expert Editing Studio) -->
   <rect x="132" y="216" width="32" height="80" rx="16" fill="#E05A33"/>
   <rect x="186" y="162" width="32" height="188" rx="16" fill="#EB6B46"/>
   <rect x="240" y="128" width="32" height="256" rx="16" fill="#F1F5F9"/>

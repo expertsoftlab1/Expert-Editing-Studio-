@@ -1,5 +1,5 @@
 {
-  "name": "Sada Studio",
+  "name": "Expert Editing Studio",
   "description": "Urdu and English video editor with AI scene analysis and synchronized text-to-speech voiceover generation.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

@@ -15,8 +15,8 @@ export default defineConfig(() => {
         includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png', 'pwa-maskable-512x512.png'],
         manifest: {
           id: '/',
-          name: 'Sada Studio',
-          short_name: 'Sada Studio',
+          name: 'Expert Editing Studio',
+          short_name: 'Expert Edit',
           description: 'Offline-ready landscape video editor with Urdu & English TTS and auto captions.',
           theme_color: '#0E1014',
           background_color: '#0E1014',

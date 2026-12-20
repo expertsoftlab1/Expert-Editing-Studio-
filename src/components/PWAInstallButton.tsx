@@ -55,7 +55,7 @@ export default function PWAInstallButton({ compact = false }: PWAInstallButtonPr
             >
               <div className="flex items-center justify-between mb-2">
                 <h3 className="font-display text-sm font-semibold text-[#F1F5F9]">
-                  Install Sada Studio
+                  Install Expert Editing Studio
                 </h3>
                 <button
                   type="button"
