@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.expert_editing_studio.twa",
+        "sha256_cert_fingerprints": ["BA:67:7B:10:E0:25:52:2A:CE:80:69:AA:52:28:58:D3:AB:97:D7:9C:FC:31:F1:1E:BC:30:45:11:CB:8A:3F:CB"]
+      }
+    }]
